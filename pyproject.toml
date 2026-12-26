@@ -1,6 +1,6 @@
 [project]
 name = "flyte-mcp"
-version = "0.1.1"
+version = "0.1.2"
 description = "MCP server exposing Flyte V2 SDK knowledge (symbols, patterns, examples) to AI assistants."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -22,7 +22,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
-    "mcp>=1.0.0",
+    "mcp>=1.0.0,<2",
 ]
 
 [project.urls]
