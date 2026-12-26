@@ -68,7 +68,7 @@ def list_recent_runs(limit: int = 10) -> list[dict]:
     if err:
         return [{"error": err}]
     try:
-        runs = Run.listall(limit=limit)
+        runs = Run.listall(limit=limit, sort_by=("created_at", "desc"))
         return [
             {"run_id": r.name, "status": _phase_name(r), "url": getattr(r, "url", None)}
             for r in runs
