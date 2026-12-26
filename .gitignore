@@ -11,3 +11,12 @@ build/
 *.egg
 .DS_Store
 node_modules/
+
+# local agent files
+.superpowers/
+.claude/
+CLAUDE.md
+**/settings.local.json
+**/scheduled_tasks.lock
+.apache-steward/
+docs/superpowers/
